@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "CHALLENGE_NOT_FOUND",
+    "message": "Challenge not found",
+    "details": "See GET /challenges for the catalog"
+  },
+  "timestamp": "2026-11-28T16:40:54.918930409Z",
+  "request_id": "02ff1e78-d27a-41ba-a39e-8fc8db6c82eb"
+}

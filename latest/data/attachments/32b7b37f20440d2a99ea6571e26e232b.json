@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid input",
+    "details": "page must be between 1 and 1000000"
+  },
+  "timestamp": "2026-11-28T16:41:01.812499228Z",
+  "request_id": "67cc34d4-bab2-49a6-be3a-3259055ca794"
+}

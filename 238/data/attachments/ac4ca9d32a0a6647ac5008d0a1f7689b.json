@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "steps must be at most 20 characters long"
+  },
+  "timestamp": "2026-11-28T16:40:44.263799416Z",
+  "request_id": "4d41778b-63a1-4f2c-90e6-3af4063e94ae"
+}
