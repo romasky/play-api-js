@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_CREDENTIALS",
+    "message": "Username and password do not match any user in this service.",
+    "details": "invalid credentials: username \"locked_out_user\""
+  },
+  "timestamp": "2026-11-29T16:52:18.117984367Z",
+  "request_id": "6523ee0d-6eb6-49dc-89a9-02ded51fa397"
+}

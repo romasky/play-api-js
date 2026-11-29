@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid query parameter",
+    "details": "per_page must be an integer"
+  },
+  "timestamp": "2026-11-29T16:47:27.325975022Z",
+  "request_id": "03b2e6e7-86b4-4a8f-ab2e-fc3c4a841721"
+}

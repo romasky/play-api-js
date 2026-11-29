@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "TOO_MANY_REDIRECTS",
+    "message": "redirect count must be <= 10",
+    "details": "redirect count must be <= 10: got 11"
+  },
+  "timestamp": "2026-11-29T16:48:11.677397177Z",
+  "request_id": "000e13c6-2d99-4aec-8446-d67bddd0df89"
+}

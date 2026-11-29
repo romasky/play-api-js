@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid input",
+    "details": "severity must be one of low, medium, high, critical"
+  },
+  "timestamp": "2026-11-29T16:46:57.242088829Z",
+  "request_id": "2cbd5a0a-1a8c-4ef5-ad03-e4b411a7a5fa"
+}

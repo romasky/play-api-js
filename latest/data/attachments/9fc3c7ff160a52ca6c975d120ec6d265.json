@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "UPGRADE_REQUIRED",
+    "message": "This endpoint speaks WebSocket",
+    "details": "the Upgrade header must be websocket"
+  },
+  "timestamp": "2026-11-29T16:47:49.748352545Z",
+  "request_id": "2b6afe83-00f1-423d-85c7-d14cf13622d5"
+}
