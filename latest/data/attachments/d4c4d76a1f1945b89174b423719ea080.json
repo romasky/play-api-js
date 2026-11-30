@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "email is required"
+  },
+  "timestamp": "2026-11-30T20:53:47.982558756Z",
+  "request_id": "1ab59154-72d0-441c-8644-a16a39dd5aea"
+}

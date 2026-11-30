@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid input",
+    "details": "description must be at most 200 characters"
+  },
+  "timestamp": "2026-11-30T20:55:57.098417881Z",
+  "request_id": "3ccf34c3-d2e1-4527-9194-2ca9295003e7"
+}

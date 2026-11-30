@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "expected must be at most 2000 characters long"
+  },
+  "timestamp": "2026-11-30T20:54:16.643882341Z",
+  "request_id": "c4eb173d-32b6-436b-8671-261cbc82e9e4"
+}

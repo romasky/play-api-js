@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid input",
+    "details": "title, expected and actual must not be blank"
+  },
+  "timestamp": "2026-11-30T20:54:12.498370907Z",
+  "request_id": "988affc6-1ada-442c-996a-65109d407224"
+}

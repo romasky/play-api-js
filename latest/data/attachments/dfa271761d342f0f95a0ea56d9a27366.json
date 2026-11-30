@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "challenge_id": "patch-first-name",
+  "already_solved": false,
+  "attempt_id": "6b0de284eb12c1706fd98eea",
+  "status": "open",
+  "started_at": "2026-11-30T20:54:28.232Z",
+  "expires_at": "2026-12-01T20:54:27.602Z",
+  "target": {
+    "user_id": "6b0de284eb12c1706fd98ee9",
+    "email": "sandbox-ca6783488ff49c6b01ae989907b7bb64@play-qa.com",
+    "username": "sandbox_ca6783488ff49c6b01ae",
+    "password": "0c47e4a1b2b198826cecb1ea",
+    "note": "login with the credentials to get a token"
+  }
+}
