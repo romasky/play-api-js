@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "user_id": "6b113c1feb12c1706fd995c9",
+  "total": 1,
+  "returned": 1,
+  "reports": [
+    {
+      "report_id": "6b113c20eb12c1706fd995d0",
+      "bug_id": "timezone-shift",
+      "title": "GET /buggy/schedule returns a wrong result",
+      "severity": "medium",
+      "score_total": 100,
+      "created_at": "2026-12-03T09:53:36.862Z"
+    }
+  ]
+}
