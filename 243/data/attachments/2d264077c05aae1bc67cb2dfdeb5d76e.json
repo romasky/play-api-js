@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "id": "6b12ed4aeb12c1706fd99965",
+      "email": "r9ar98z4ip@play-qa.com",
+      "username": "user_k7l7fjbb",
+      "profile": {
+        "first_name": "Testbnhiva",
+        "last_name": "Userphoutn"
+      },
+      "contacts": {
+        "phone_verified": false
+      },
+      "address": {
+        "country": "Countryng1w1m2l9yio"
+      },
+      "employment": {},
+      "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "dark",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+      },
+      "metadata": {
+        "created_at": "2026-12-04T16:41:46.246Z",
+        "updated_at": "2026-12-04T16:41:46.403Z",
+        "expires_at": "2026-12-05T16:41:46.246Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+      }
+    }
+  ],
+  "page": 1,
+  "per_page": 10,
+  "total": 1,
+  "total_pages": 1
+}
