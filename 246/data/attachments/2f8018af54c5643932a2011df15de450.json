@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": "6b1723cdeb12c1706fd9a3c7",
+      "email": "b95x6nm8vd@play-qa.com",
+      "username": "ea1gvgqhblc5pg0q6nlusvrb43xqrw",
+      "profile": {
+        "first_name": "Testoxtqsz",
+        "last_name": "Userjhmimr"
+      },
+      "contacts": {
+        "phone_verified": false
+      },
+      "address": {},
+      "employment": {},
+      "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+      },
+      "metadata": {
+        "created_at": "2026-12-07T21:23:25.411Z",
+        "updated_at": "2026-12-07T21:23:25.411Z",
+        "expires_at": "2026-12-08T21:23:25.411Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+      }
+    },
+    {
+      "id": "6b17252beb12c1706fd9a485",
+      "email": "sandbox-30f0f6bdf8dd73f80ee1fd545b1c5bfa@play-qa.com",
+      "username": "sandbox_30f0f6bdf8dd73f80ee1",
+      "profile": {
+        "first_name": "Sandbox",
+        "last_name": "User"
+      },
+      "contacts": {
+        "phone_verified": false
+      },
+      "address": {},
+      "employment": {},
+      "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+      },
+      "metadata": {
+        "created_at": "2026-12-07T21:29:15.82Z",
+        "updated_at": "2026-12-07T21:29:15.82Z",
+        "expires_at": "2026-12-08T21:29:15.82Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+      }
+    }
+  ],
+  "page": 2,
+  "per_page": 2,
+  "total": 144,
+  "total_pages": 72
+}

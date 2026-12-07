@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "PAYLOAD_TOO_LARGE",
+    "message": "Request body exceeds the 1048576 byte input limit",
+    "details": "http: request body too large"
+  },
+  "timestamp": "2026-12-07T21:30:21.775942297Z",
+  "request_id": "ac7f8167-d3fb-447c-813e-9378c3cff646"
+}
