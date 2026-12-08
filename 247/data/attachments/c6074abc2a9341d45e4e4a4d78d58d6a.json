@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_FILTER_VALUE",
+    "message": "filter value is not valid for this field",
+    "details": "filter value is not valid for this field: \"ocuimvs153g0bm58oosie4b9jyygnstvucs49r8rx14f1p3frf3dtfyl6zqb4jkz8\" for \"address.country\" must be 1-64 characters"
+  },
+  "timestamp": "2026-12-08T20:05:03.333331955Z",
+  "request_id": "5fb6f83c-6f90-4f80-a0c2-1c31d75a6d30"
+}

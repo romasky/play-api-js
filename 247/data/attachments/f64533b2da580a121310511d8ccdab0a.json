@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid role",
+    "details": "Allowed roles: user, admin. Note that the data model also accepts \"moderator\", but v1 does not grant it."
+  },
+  "timestamp": "2026-12-08T20:04:16.287717324Z",
+  "request_id": "c62d7dca-ed62-43d5-874a-bb7dbbb1a20a"
+}
