@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid query parameter",
+    "details": "reset must be true or false"
+  },
+  "timestamp": "2026-12-09T23:09:19.68873104Z",
+  "request_id": "df9974fa-f581-4194-8eba-2dfeecfdabbb"
+}

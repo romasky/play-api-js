@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "FILE_TOO_LARGE",
+    "message": "The file is too large",
+    "details": "the file must be at most 5242880 bytes"
+  },
+  "timestamp": "2026-12-09T23:11:22.036985264Z",
+  "request_id": "6eba6ee8-ec8c-415c-bf13-08688f3ff262"
+}

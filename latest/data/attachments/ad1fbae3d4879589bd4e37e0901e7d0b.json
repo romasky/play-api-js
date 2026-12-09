@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "first name must be at least 2 characters long"
+  },
+  "timestamp": "2026-12-09T23:08:53.589097637Z",
+  "request_id": "c4fc2900-ad2b-442a-bc28-1e723cfc4827"
+}
