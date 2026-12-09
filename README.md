@@ -15,7 +15,7 @@
 
 ## ✨ Key Highlights
 
-- **799 BDD scenarios across 45 feature files, calling all 79 operations of the Swagger spec** — users, auth (opaque token, Basic, JWT, store personas), admin, temp mail + SMTP simulator, files, webhooks, the intentionally buggy API, chaos endpoints, challenges, SSE / WebSocket and the API documents
+- **799 BDD scenarios across 45 feature files, calling all 79 operations in this suite's Swagger scope** — users, auth (opaque token, Basic, JWT, store personas), admin, temp mail + SMTP simulator, files, webhooks, the intentionally buggy API, chaos endpoints, challenges, SSE / WebSocket and the API documents
 - **Every negative scenario asserts both the HTTP status and `error.code`**; token-security guards cover absent / empty / malformed `Authorization` headers and cross-account attempts (`403 FORBIDDEN`)
 - **Strict 2xx contracts** — every 2xx JSON body is validated against a JSON Schema (ajv, strict types) registered per `(method, path)`, whatever the scenario asserts afterwards
 - **Per-endpoint rate-limit pacing** in the HTTP client — the server's per-IP token buckets are paced at their refill rate, never retried
@@ -48,7 +48,7 @@
 play-api-js/
 ├── cucumber.js                    # Cucumber config (runner, formatters, tag filter, parallel: 1)
 ├── allurerc.mjs                   # Allure 3 config: report name, epic → feature grouping, failure categories
-├── spec/openapi.json              # Swagger 2.0 snapshot the expectations are written against (79 operations)
+├── spec/openapi.json              # Swagger 2.0 snapshot (includes newer out-of-scope account operations)
 ├── tools/
 │   ├── spec.js                    # shared snapshot loader for the two tools below
 │   ├── spec-drift.js              # live Swagger vs snapshot — operations and response codes that moved

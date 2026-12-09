@@ -15,6 +15,12 @@ const path = require('path');
 const { BASE } = require('../src/http/paths');
 const { ROOT, METHODS, loadSnapshot, operations } = require('./spec');
 
+// The live Swagger now also publishes the separate account web application API. It is not part of this
+// repository's 79-operation /api/v1 test suite, so keep it out of the denominator until account scenarios
+// and contracts are added deliberately.
+const OUT_OF_SCOPE_PREFIXES = ['/account'];
+const inScope = (template) => !OUT_OF_SCOPE_PREFIXES.some((prefix) => template === prefix || template.startsWith(`${prefix}/`));
+
 const CALL = new RegExp(`^(${METHODS.join('|')}) (${BASE}/\\S*)$`);
 const WS = new RegExp(`^WebSocket connect (${BASE}/\\S+)$`); // a WebSocket handshake is its own sub-step (services/realtime.js)
 
@@ -58,7 +64,7 @@ function main() {
   const resultsDir = arg('--results', path.join(ROOT, 'allure-results'));
   const min = Number(arg('--min', '0'));
 
-  const ops = templates(loadSnapshot());
+  const ops = Object.fromEntries(Object.entries(templates(loadSnapshot())).filter(([op]) => inScope(op.split(' ')[1])));
   const covered = new Set([...called(resultsDir)].map((c) => owner(...c.split(' '), ops)).filter(Boolean));
   for (const op of Object.keys(ops).filter((o) => !covered.has(o)).sort()) console.log('NOT CALLED', op);
   const percent = (100 * covered.size) / Object.keys(ops).length;
