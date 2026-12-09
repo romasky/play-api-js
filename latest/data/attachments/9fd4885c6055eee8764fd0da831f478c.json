@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "NO_OPEN_ATTEMPT",
+    "message": "No open attempt for this challenge",
+    "details": "Start the challenge first (POST /challenges/{id}/start); an attempt may also have expired or been reset"
+  },
+  "timestamp": "2026-12-09T01:05:32.015101693Z",
+  "request_id": "d1214e42-8a5c-4098-94b2-e2dc4c2f89be"
+}

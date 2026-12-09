@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid query parameter",
+    "details": "limit must be an integer"
+  },
+  "timestamp": "2026-12-09T01:05:33.672787941Z",
+  "request_id": "b69f24d1-fcad-4ac0-aa3e-a1f6e3bb6da8"
+}

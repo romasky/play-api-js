@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid input",
+    "details": "tz must be a valid IANA zone name (e.g. Europe/Moscow)"
+  },
+  "timestamp": "2026-12-09T01:05:42.689428287Z",
+  "request_id": "b1d61756-ba43-46cb-9c6e-696e34b14aa6"
+}
