@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_COUNT",
+    "message": "count must be an integer in 1-50",
+    "details": "count must be an integer in 1-50: got 0"
+  },
+  "timestamp": "2026-12-11T01:12:39.478328429Z",
+  "request_id": "33c2fbf3-2ec1-4162-baa7-f39f443c0fcc"
+}

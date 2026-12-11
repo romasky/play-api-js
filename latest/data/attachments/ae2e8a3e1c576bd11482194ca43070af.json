@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "json: cannot unmarshal array into Go value of type models.BugReportRequest"
+  },
+  "timestamp": "2026-12-11T01:12:11.912137583Z",
+  "request_id": "7aa1ab74-9f9c-497d-8f8d-1f5455f2b937"
+}
