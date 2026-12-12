@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "access t t l seconds must be at least 1 characters long"
+  },
+  "timestamp": "2026-12-12T23:46:27.914125193Z",
+  "request_id": "7e70b1e9-3b91-41ff-9e15-9607a5406bac"
+}

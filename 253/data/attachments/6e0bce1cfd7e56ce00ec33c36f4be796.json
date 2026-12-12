@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_TIMEOUT",
+    "message": "after must be a finite number >= 0",
+    "details": "after must be a finite number >= 0: not a number: \"abc\""
+  },
+  "timestamp": "2026-12-12T23:45:54.881266269Z",
+  "request_id": "dba23ba4-b5b5-4d95-bd44-a4ef9226ba40"
+}

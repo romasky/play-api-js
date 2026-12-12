@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "refresh token is required"
+  },
+  "timestamp": "2026-12-12T23:47:35.141356571Z",
+  "request_id": "ba2f6781-3272-4cab-ba97-3705ac97a580"
+}

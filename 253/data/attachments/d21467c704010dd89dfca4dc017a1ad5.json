@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "REPORT_NOT_FOUND",
+    "message": "Bug report not found",
+    "details": "The id is unknown or the report belongs to another player"
+  },
+  "timestamp": "2026-12-12T23:45:35.21753896Z",
+  "request_id": "cf49c0e8-4883-49f5-a7b8-71db8f135e68"
+}
