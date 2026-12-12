@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_LOCAL_PART",
+    "message": "invalid local part: must be 3-30 characters",
+    "details": "invalid local part: must be 3-30 characters"
+  },
+  "timestamp": "2026-12-12T01:15:52.034606983Z",
+  "request_id": "254f4441-c049-4430-a8a1-43a9ca2e7560"
+}

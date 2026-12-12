@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "PAYLOAD_TOO_LARGE",
+    "message": "Request body too large",
+    "details": "The request body must be at most 16 KiB"
+  },
+  "timestamp": "2026-12-12T01:16:38.220351945Z",
+  "request_id": "20ff137c-5fcc-432e-aab5-bcb7cbed4519"
+}

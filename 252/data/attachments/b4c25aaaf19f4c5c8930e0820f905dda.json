@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "header": {
+    "alg": "HS256",
+    "typ": "JWT"
+  },
+  "payload": {
+    "email": "gov5flpwuv@play-qa.com",
+    "exp": 1797038033,
+    "iat": 1797038032,
+    "iss": "play-qa.com",
+    "jti": "670c4add228135c2a1d8b7686fb0cf25",
+    "sub": "6b1c9fc4eb12c1706fd9bb28",
+    "type": "access"
+  },
+  "signature_valid": true,
+  "expired": true,
+  "expires_at": "2026-12-12T01:13:53Z",
+  "issued_at": "2026-12-12T01:13:52Z"
+}
