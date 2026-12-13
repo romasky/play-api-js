@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_FILTER_VALUE",
+    "message": "filter value is not valid for this field",
+    "details": "filter value is not valid for this field: \"tsd6uzrk9xb6n3opk1o4wkdaqeewbpzidy4s5odw9gnue2sgjudb4mv31ip0z4abm\" for \"address.country\" must be 1-64 characters"
+  },
+  "timestamp": "2026-12-13T23:31:58.290870244Z",
+  "request_id": "e5661c1d-73f8-4cd0-9c3c-c48b1178463d"
+}

@@ -1,0 +1,110 @@
+{
+  "users": [
+    {
+      "id": "6b1f2adeeb12c1706fd9c289",
+      "email": "07lxqyrwjz@play-qa.com",
+      "username": "user_9r6ql4nf",
+      "profile": {
+        "first_name": "Testfejsdy",
+        "last_name": "Userjonxpk"
+      },
+      "contacts": {
+        "phone_verified": false
+      },
+      "address": {},
+      "employment": {},
+      "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+      },
+      "metadata": {
+        "created_at": "2026-12-13T23:31:42.521Z",
+        "updated_at": "2026-12-13T23:31:42.521Z",
+        "expires_at": "2026-12-14T23:31:42.521Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+      }
+    },
+    {
+      "id": "6b1f2addeb12c1706fd9c288",
+      "email": "vupus4vgti@play-qa.com",
+      "username": "user_6ngaaj6v",
+      "profile": {
+        "first_name": "Testuntbij",
+        "last_name": "Userdvckgn"
+      },
+      "contacts": {
+        "phone_verified": false
+      },
+      "address": {},
+      "employment": {},
+      "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+      },
+      "metadata": {
+        "created_at": "2026-12-13T23:31:41.386Z",
+        "updated_at": "2026-12-13T23:31:41.386Z",
+        "expires_at": "2026-12-14T23:31:41.386Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+      }
+    },
+    {
+      "id": "6b1f2addeb12c1706fd9c286",
+      "email": "sandbox-d08671ec272fcf95370800e06bc66e1a@play-qa.com",
+      "username": "sandbox_d08671ec272fcf953708",
+      "profile": {
+        "first_name": "Sandbox",
+        "last_name": "User"
+      },
+      "contacts": {
+        "phone_verified": false
+      },
+      "address": {},
+      "employment": {},
+      "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+      },
+      "metadata": {
+        "created_at": "2026-12-13T23:31:41.338Z",
+        "updated_at": "2026-12-13T23:31:41.338Z",
+        "expires_at": "2026-12-14T23:31:41.338Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+      }
+    }
+  ],
+  "page": 1,
+  "per_page": 3,
+  "total": 611,
+  "total_pages": 204
+}
