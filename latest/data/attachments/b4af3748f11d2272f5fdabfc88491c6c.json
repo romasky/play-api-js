@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "username is required; password is required"
+  },
+  "timestamp": "2026-12-15T04:41:21.954809332Z",
+  "request_id": "599e8b09-bec1-4674-9f3a-b832fd5ed180"
+}
