@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "id": "6b2205e8eb12c1706fd9c9db",
+      "email": "08bb4syjv4@play-qa.com",
+      "username": "user_lyok2myl",
+      "profile": {
+        "first_name": "Testzqbadi",
+        "last_name": "Usersjyiye"
+      },
+      "contacts": {
+        "phone_verified": false
+      },
+      "address": {},
+      "employment": {},
+      "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+      },
+      "metadata": {
+        "created_at": "2026-12-16T03:30:48.991Z",
+        "updated_at": "2026-12-16T03:30:48.991Z",
+        "expires_at": "2026-12-17T03:30:48.991Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "admin"
+      },
+      "has_active_token": true
+    }
+  ],
+  "page": 1,
+  "per_page": 10,
+  "total": 1,
+  "total_pages": 1
+}
