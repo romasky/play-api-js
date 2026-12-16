@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_SIGNATURE",
+    "message": "Invalid token signature",
+    "details": "The token was not signed by this server"
+  },
+  "timestamp": "2026-12-16T18:44:08.563628429Z",
+  "request_id": "29326b52-6168-4853-82d6-1a36e5062548"
+}

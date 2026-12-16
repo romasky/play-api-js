@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_TOKEN_FORMAT",
+    "message": "Invalid token format",
+    "details": "Expected three dot-separated base64url segments"
+  },
+  "timestamp": "2026-12-16T18:44:07.397955257Z",
+  "request_id": "322dd335-b292-41a5-b66f-f993a487b7b0"
+}

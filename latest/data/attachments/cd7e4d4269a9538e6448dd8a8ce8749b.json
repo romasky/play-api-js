@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "token is required"
+  },
+  "timestamp": "2026-12-16T18:41:58.651757619Z",
+  "request_id": "1d5e979c-cf0c-4f80-97f3-08998c31c3d6"
+}

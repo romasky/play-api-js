@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid params",
+    "details": "invalid params: params must be a JSON object"
+  },
+  "timestamp": "2026-12-16T18:42:09.204571805Z",
+  "request_id": "7606cc35-d871-4717-94f9-203f0dca4e08"
+}
