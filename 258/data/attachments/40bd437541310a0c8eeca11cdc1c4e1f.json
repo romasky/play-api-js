@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request",
+    "details": "invalid input: page must be a positive integer"
+  },
+  "timestamp": "2026-12-17T14:58:33.448833525Z",
+  "request_id": "5e9e9a73-bf2c-42dc-b51f-c1e38a150bab"
+}

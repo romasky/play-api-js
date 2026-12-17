@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "title must be at most 200 characters long"
+  },
+  "timestamp": "2026-12-17T14:55:34.160025762Z",
+  "request_id": "57fd81df-e9f6-48d8-b848-cdd1bdacefd6"
+}

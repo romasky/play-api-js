@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "MISSING_TOKEN",
+    "message": "Authorization header is required",
+    "details": "Please provide Bearer token in Authorization header"
+  },
+  "timestamp": "2026-12-17T14:55:55.165720703Z",
+  "request_id": "9e5d517b-9a7a-4fc2-b86c-85b8bee6da6b"
+}
