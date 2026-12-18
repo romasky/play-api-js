@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_FILTER_VALUE",
+    "message": "filter value is not valid for this field",
+    "details": "filter value is not valid for this field: \"\" for \"address.country\" must be 1-64 characters"
+  },
+  "timestamp": "2026-12-18T14:45:41.585292382Z",
+  "request_id": "fac8d048-f0cf-4a72-962f-a05973f0cdc5"
+}

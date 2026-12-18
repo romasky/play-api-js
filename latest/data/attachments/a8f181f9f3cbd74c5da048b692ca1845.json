@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid input",
+    "details": "date must be a valid calendar date in YYYY-MM-DD format"
+  },
+  "timestamp": "2026-12-18T14:45:54.551404383Z",
+  "request_id": "0b756109-01d3-4776-bd9a-dd7f2302cbc9"
+}

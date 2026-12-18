@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_CREDENTIALS",
+    "message": "Username and password do not match any user in this service.",
+    "details": "invalid credentials: username \"standard_user\""
+  },
+  "timestamp": "2026-12-18T14:51:18.488040117Z",
+  "request_id": "cb4aaf49-902a-4256-b2ef-34c353dd694f"
+}
