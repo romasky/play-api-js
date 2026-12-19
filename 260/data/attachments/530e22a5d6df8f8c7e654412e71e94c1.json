@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "id": "6b268c85eb12c1706fd9d8a5",
+      "email": "sandbox-eee4a9cba8886dec5423f67d7b632a7e@play-qa.com",
+      "username": "sandbox_eee4a9cba8886dec5423",
+      "profile": {
+        "first_name": "Sandbox",
+        "last_name": "User"
+      },
+      "contacts": {
+        "phone_verified": false
+      },
+      "address": {},
+      "employment": {},
+      "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+      },
+      "metadata": {
+        "created_at": "2026-12-19T13:54:13.383Z",
+        "updated_at": "2026-12-19T13:54:20.772Z",
+        "expires_at": "2026-12-20T13:54:13.383Z",
+        "last_login_at": "2026-12-19T13:54:20.772Z",
+        "login_count": 1,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+      }
+    }
+  ],
+  "page": 1,
+  "per_page": 1,
+  "total": 628,
+  "total_pages": 628
+}

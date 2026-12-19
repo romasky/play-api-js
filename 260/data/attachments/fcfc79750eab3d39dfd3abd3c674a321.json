@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_SEED_CODE",
+    "message": "Invalid admin seed code",
+    "details": "This is 403, not 401: no identity was claimed, so nothing failed to authenticate — the request simply may not do this"
+  },
+  "timestamp": "2026-12-19T13:54:53.807729202Z",
+  "request_id": "21b7e6d2-79cb-4e98-b17e-c5cf6da8b1f0"
+}

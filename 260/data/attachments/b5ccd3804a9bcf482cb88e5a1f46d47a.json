@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid query parameter",
+    "details": "steps must be between 5 and 100"
+  },
+  "timestamp": "2026-12-19T13:55:01.216978156Z",
+  "request_id": "98534aa0-bc60-470c-8e33-d579d79d7329"
+}
