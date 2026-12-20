@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_TOKEN_FORMAT",
+    "message": "Invalid token format",
+    "details": "The token is longer than this endpoint accepts"
+  },
+  "timestamp": "2026-12-20T14:10:41.513931099Z",
+  "request_id": "01f9699b-cece-4e81-ba0d-d25895620d3f"
+}

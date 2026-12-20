@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "USER_LOCKED_OUT",
+    "message": "Sorry, this user has been locked out.",
+    "details": "this user has been locked out: locked_out_user"
+  },
+  "timestamp": "2026-12-20T14:13:40.1878148Z",
+  "request_id": "79a4b134-fca8-42fd-bc8f-8d6c6b421994"
+}

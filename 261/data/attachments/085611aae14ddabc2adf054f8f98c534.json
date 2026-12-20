@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "total": 1,
+  "returned": 1,
+  "files": [
+    {
+      "file_id": "fil_5823e77086f25ed38bea4b91b0764421",
+      "filename": "note.txt",
+      "size": 23,
+      "content_type": "text/plain",
+      "declared_type": "text/plain",
+      "description": "",
+      "download_url": "/api/v1/files/fil_5823e77086f25ed38bea4b91b0764421/download",
+      "created_at": "2026-12-20T14:08:05.304Z",
+      "expires_at": "2026-12-21T14:08:05.304Z"
+    }
+  ]
+}
