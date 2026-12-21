@@ -1,0 +1,19 @@
+{
+  "messages": [
+    {
+      "id": "6b296490eb12c1706fd9e0f1",
+      "from": "b@e.com",
+      "subject": "Second",
+      "body_preview": "Body 2",
+      "received_at": "2026-12-21T17:40:32.714Z"
+    },
+    {
+      "id": "6b296490eb12c1706fd9e0f0",
+      "from": "a@e.com",
+      "subject": "First",
+      "body_preview": "Body 1",
+      "received_at": "2026-12-21T17:40:32.612Z"
+    }
+  ],
+  "count": 2
+}

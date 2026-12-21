@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "NO_FILE",
+    "message": "The file field is required",
+    "details": "Add a `file` part to the multipart body"
+  },
+  "timestamp": "2026-12-21T17:41:04.333384246Z",
+  "request_id": "0bf50f8f-8414-4414-a5ab-08805bd19a29"
+}

@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid input",
+    "details": "steps[1] must not be blank"
+  },
+  "timestamp": "2026-12-21T17:39:46.693847778Z",
+  "request_id": "96101df6-afb6-4258-9da4-7f4324a5fdb0"
+}

@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid input",
+    "details": "limit must be between 1 and 50"
+  },
+  "timestamp": "2026-12-21T17:39:57.508483462Z",
+  "request_id": "df4b3436-cf6b-461c-b3c3-8eb4b4ec2317"
+}
