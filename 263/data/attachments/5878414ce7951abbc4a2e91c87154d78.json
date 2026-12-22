@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "json: cannot unmarshal number into Go struct field CreateAdminRequest.seed_code of type string"
+  },
+  "timestamp": "2026-12-22T15:38:25.090830148Z",
+  "request_id": "fd66ffdb-c137-4f4c-9eb6-cc1964f654ca"
+}
