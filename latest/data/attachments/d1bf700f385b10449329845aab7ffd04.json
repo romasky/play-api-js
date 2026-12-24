@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": "6b2d3a47eb12c1706fd9eb32",
+      "email": "vmf8pixhjf@play-qa.com",
+      "username": "user_ohj91wm6",
+      "profile": {
+        "first_name": "Testqtetgj",
+        "last_name": "Useruxdloz"
+      },
+      "contacts": {
+        "phone_verified": false
+      },
+      "address": {},
+      "employment": {},
+      "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+      },
+      "metadata": {
+        "created_at": "2026-12-24T15:29:11.901Z",
+        "updated_at": "2026-12-24T15:29:11.901Z",
+        "expires_at": "2026-12-25T15:29:11.901Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+      }
+    },
+    {
+      "id": "6b2d3a47eb12c1706fd9eb31",
+      "email": "2lf0n1u173@play-qa.com",
+      "username": "user_d54pqryp",
+      "profile": {
+        "first_name": "Testktpalu",
+        "last_name": "Usernkaiub"
+      },
+      "contacts": {
+        "phone_verified": false
+      },
+      "address": {},
+      "employment": {},
+      "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+      },
+      "metadata": {
+        "created_at": "2026-12-24T15:29:11.762Z",
+        "updated_at": "2026-12-24T15:29:11.762Z",
+        "expires_at": "2026-12-25T15:29:11.762Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "admin"
+      }
+    }
+  ],
+  "page": 1,
+  "per_page": 2,
+  "total": 596,
+  "total_pages": 298
+}

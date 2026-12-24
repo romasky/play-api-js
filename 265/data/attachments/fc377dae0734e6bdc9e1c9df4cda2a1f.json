@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "seed code must be at most 128 characters long"
+  },
+  "timestamp": "2026-12-24T15:30:11.404028617Z",
+  "request_id": "efb4e1a6-622e-4440-891e-6fcdcc7dd7cc"
+}

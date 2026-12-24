@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "WRONG_TOKEN_TYPE",
+    "message": "Wrong token type",
+    "details": "This endpoint requires a refresh token, not an access token"
+  },
+  "timestamp": "2026-12-24T15:31:34.394372779Z",
+  "request_id": "36c4b413-47ec-4c6a-bcbb-162991b86f4f"
+}
