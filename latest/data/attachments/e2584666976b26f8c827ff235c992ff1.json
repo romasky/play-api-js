@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_SORT_DIR",
+    "message": "sort direction must be asc or desc",
+    "details": "sort direction must be asc or desc: got \"up\" (use asc or desc)"
+  },
+  "timestamp": "2026-12-25T15:31:13.167926565Z",
+  "request_id": "3d2ee992-d937-4778-9a56-aecbd5a32d87"
+}

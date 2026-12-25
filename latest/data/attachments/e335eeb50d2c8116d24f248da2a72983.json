@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "header": {
+    "alg": "HS256",
+    "typ": "JWT"
+  },
+  "payload": {
+    "email": "7bhlmqpm2e@play-qa.com",
+    "exp": 1798213523,
+    "iat": 1798212623,
+    "iss": "play-qa.com",
+    "jti": "2595756de87eebb56ebe7dddbb916f55",
+    "sub": "6b2e8c0feb12c1706fd9ee8d",
+    "type": "access"
+  },
+  "signature_valid": true,
+  "expired": false,
+  "expires_at": "2026-12-25T15:45:23Z",
+  "issued_at": "2026-12-25T15:30:23Z"
+}
