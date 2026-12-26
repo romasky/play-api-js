@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_FILTER_VALUE",
+    "message": "filter value is not valid for this field",
+    "details": "filter value is not valid for this field: \"3m4qc4q6i26etladb5c8msah160jm37ak3yyi964hoe00jb0e1oev1l83rvd1zomj\" for \"address.country\" must be 1-64 characters"
+  },
+  "timestamp": "2026-12-26T14:44:33.691869547Z",
+  "request_id": "a2b0b4ac-6db5-499b-94e3-cb5fadf58b16"
+}

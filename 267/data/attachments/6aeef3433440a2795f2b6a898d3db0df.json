@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_JWT_FORMAT",
+    "message": "The value is not a well-formed JWT",
+    "details": "the token is not a well-formed JWT: the header segment is not valid base64url"
+  },
+  "timestamp": "2026-12-26T14:44:19.569274961Z",
+  "request_id": "3cc7e2ee-cb6f-45ae-9bde-90b200f5d9f5"
+}
