@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "CORRUPTED_FILE",
+    "message": "The content does not match the file extension",
+    "details": ".png should contain image/png but the content is text/plain"
+  },
+  "timestamp": "2026-12-27T15:10:12.775445232Z",
+  "request_id": "4d7aa24a-20e3-45ae-9cf6-68f5a276bdec"
+}

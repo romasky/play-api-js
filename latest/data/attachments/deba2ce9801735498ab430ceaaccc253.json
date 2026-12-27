@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_REDIRECT_COUNT",
+    "message": "redirect count must be an integer >= 1",
+    "details": "redirect count must be an integer >= 1: got 0"
+  },
+  "timestamp": "2026-12-27T15:09:22.579284638Z",
+  "request_id": "7c240a68-3b68-4065-a6e8-f5cbcdaffca1"
+}

@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "TOO_MANY_FILTERS",
+    "message": "too many filters (max 10)",
+    "details": "too many filters (max 10): got 11"
+  },
+  "timestamp": "2026-12-27T15:08:16.291278658Z",
+  "request_id": "ac48b055-df9e-4872-a722-649b5813f367"
+}

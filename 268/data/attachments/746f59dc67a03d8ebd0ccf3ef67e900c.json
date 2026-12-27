@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "qty is required"
+  },
+  "timestamp": "2026-12-27T15:08:51.298810084Z",
+  "request_id": "0c5ec5f3-a4d4-4707-bcbe-7863215e7a3b"
+}
