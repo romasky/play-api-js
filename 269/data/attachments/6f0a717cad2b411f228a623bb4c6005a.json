@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_JWT_FORMAT",
+    "message": "The value is not a well-formed JWT",
+    "details": "the token is not a well-formed JWT: expected three dot-separated segments, got 2"
+  },
+  "timestamp": "2026-12-28T18:40:58.887550163Z",
+  "request_id": "8f2cc3de-4323-440c-b223-fd7a34c7b97b"
+}

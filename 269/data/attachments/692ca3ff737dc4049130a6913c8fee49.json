@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "gender must be one of: male female other prefer_not_to_say"
+  },
+  "timestamp": "2026-12-28T18:40:44.380756212Z",
+  "request_id": "ec01a68d-e4fd-4ed8-aaf4-700425650cd5"
+}
