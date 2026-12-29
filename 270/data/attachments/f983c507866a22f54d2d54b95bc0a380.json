@@ -1,0 +1,59 @@
+{
+  "id": "evt_ffd10e207fc1791c",
+  "method": "POST",
+  "path": "/api/v1/webhooks/in/91946e4e-3687-4a6d-aa85-720b27cb9c2b",
+  "headers": {
+    "Accept": [
+      "*/*"
+    ],
+    "Accept-Encoding": [
+      "gzip, br"
+    ],
+    "Cdn-Loop": [
+      "cloudflare; loops=1"
+    ],
+    "Cf-Connecting-Ip": [
+      "135.119.132.148"
+    ],
+    "Cf-Ipcountry": [
+      "US"
+    ],
+    "Cf-Ray": [
+      "a71a1cf02d50c76b-AMS"
+    ],
+    "Cf-Visitor": [
+      "{\"scheme\":\"https\"}"
+    ],
+    "Content-Length": [
+      "18"
+    ],
+    "Content-Type": [
+      "application/json"
+    ],
+    "User-Agent": [
+      "axios/1.16.0"
+    ],
+    "X-Forwarded-For": [
+      "135.119.132.148, 104.22.109.16"
+    ],
+    "X-Forwarded-Proto": [
+      "https"
+    ],
+    "X-Playqa-Signature": [
+      "t=1798560426,v1=8fb41dd2dac9b95330e40b403cdba631c866008a2cd90e7f36c480febe6f51d1"
+    ],
+    "X-Real-Ip": [
+      "104.22.109.16"
+    ]
+  },
+  "headers_truncated": false,
+  "query_truncated": false,
+  "content_type": "application/json",
+  "body": "{\"event\":\"signed\"}",
+  "body_size": 18,
+  "body_encoding": "utf8",
+  "remote_ip": "135.119.132.148",
+  "signature_header": "t=1798560426,v1=8fb41dd2dac9b95330e40b403cdba631c866008a2cd90e7f36c480febe6f51d1",
+  "signature_valid": false,
+  "received_at": "2026-12-29T16:17:06.633Z"
+}

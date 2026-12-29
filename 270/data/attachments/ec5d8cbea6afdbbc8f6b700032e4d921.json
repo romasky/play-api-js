@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "FORBIDDEN",
+    "message": "You can only modify your own account",
+    "details": "Your token is valid, but it belongs to a different user. This is 403, not 401: the credential was accepted, the permission was not."
+  },
+  "timestamp": "2026-12-29T16:17:49.035515148Z",
+  "request_id": "8da9a19f-ab68-4daa-b9c4-25e7d3a85a7c"
+}

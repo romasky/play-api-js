@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_SEARCH",
+    "message": "search must be 1-64 characters",
+    "details": "search must be 1-64 characters: got 0 characters"
+  },
+  "timestamp": "2026-12-29T16:16:43.672706614Z",
+  "request_id": "715ecb32-4cf4-4495-acaa-f56da39304e1"
+}
