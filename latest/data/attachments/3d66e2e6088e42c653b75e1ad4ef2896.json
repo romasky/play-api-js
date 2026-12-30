@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "TOKEN_EXPIRED",
+    "message": "Token has expired",
+    "details": "Obtain a new access token via POST /api/v1/jwt/refresh"
+  },
+  "timestamp": "2026-12-30T16:02:05.808925969Z",
+  "request_id": "83b0e90c-8704-42e1-9afa-315785c7105a"
+}
