@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "header": {
+    "alg": "HS256",
+    "typ": "JWT"
+  },
+  "payload": {
+    "email": "zeogrigvow@play-qa.com",
+    "exp": 1798732908,
+    "iat": 1798732907,
+    "iss": "play-qa.com",
+    "jti": "bbff1dc4383eae0bb3a242d6b3dfef0b",
+    "sub": "6b367c5eeb12c1706fda04a6",
+    "type": "access"
+  },
+  "signature_valid": true,
+  "expired": true,
+  "expires_at": "2026-12-31T16:01:48Z",
+  "issued_at": "2026-12-31T16:01:47Z"
+}

@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "FILE_TOO_LARGE",
+    "message": "The upload is too large",
+    "details": "The whole request body must be at most 5 MiB plus a small multipart overhead"
+  },
+  "timestamp": "2026-12-31T16:04:29.843378815Z",
+  "request_id": "dbcb975e-07f2-4fb9-96d1-d30464b462dc"
+}
