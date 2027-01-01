@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "DUPLICATE_FILTER_FIELD",
+    "message": "filter field must not repeat",
+    "details": "filter field must not repeat: field \"role\" appears more than once"
+  },
+  "timestamp": "2027-01-01T16:28:41.00268059Z",
+  "request_id": "f8d7d607-d868-4df9-b2bd-c195962c5de1"
+}

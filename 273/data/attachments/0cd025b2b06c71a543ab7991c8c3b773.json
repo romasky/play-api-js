@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_INDEX",
+    "message": "index must be an integer in 0-49",
+    "details": "index must be an integer in 0-49: got -1"
+  },
+  "timestamp": "2027-01-01T16:28:28.929605046Z",
+  "request_id": "8a64dbab-f5ae-4a64-95f2-0e6442844313"
+}

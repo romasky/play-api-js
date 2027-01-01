@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "ADMIN_REQUIRED",
+    "message": "This operation requires the admin role",
+    "details": "Your token is valid, but the account it belongs to is not an admin. 401 would mean the token was not accepted; 403 means it was."
+  },
+  "timestamp": "2027-01-01T16:25:58.711716273Z",
+  "request_id": "d287fd32-5b8d-46a5-93c0-c16cd396bb08"
+}

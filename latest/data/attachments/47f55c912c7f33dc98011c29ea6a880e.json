@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_JWT_FORMAT",
+    "message": "The value is not a well-formed JWT",
+    "details": "the token is not a well-formed JWT: the token exceeds 8192 bytes"
+  },
+  "timestamp": "2027-01-01T16:26:20.60071239Z",
+  "request_id": "c53114c4-8e2c-4df8-8d3a-fe6f2fdf5ddb"
+}

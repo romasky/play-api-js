@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "FORBIDDEN",
+    "message": "You can only modify your own account",
+    "details": "Your token is valid and you are an admin, but this practice server scopes admin mutations to your own account so one student cannot delete another's work."
+  },
+  "timestamp": "2027-01-01T16:26:01.417665726Z",
+  "request_id": "a34d5d71-2a5b-43e3-9d22-411250e54a0a"
+}

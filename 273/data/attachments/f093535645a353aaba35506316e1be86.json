@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "header": {
+    "alg": "none",
+    "typ": "JWT"
+  },
+  "payload": {
+    "email": "a116ob7xmt@play-qa.com",
+    "exp": 1798821631,
+    "iat": 1798820731,
+    "iss": "play-qa.com",
+    "jti": "bd4896152119c62a0ea4d262bddc277e",
+    "sub": "6b37d37beb12c1706fda086f",
+    "type": "access"
+  },
+  "signature_valid": false,
+  "expired": false,
+  "expires_at": "2027-01-01T16:40:31Z",
+  "issued_at": "2027-01-01T16:25:31Z"
+}

@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "json: cannot unmarshal number into Go struct field JWTRefreshRequest.refresh_token of type string"
+  },
+  "timestamp": "2027-01-01T16:28:37.289523844Z",
+  "request_id": "d2737d41-57d9-4d86-abd7-28d57f87567f"
+}

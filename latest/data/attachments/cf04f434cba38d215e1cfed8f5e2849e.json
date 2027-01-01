@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_FILTER_VALUE",
+    "message": "filter value is not valid for this field",
+    "details": "filter value is not valid for this field: \"eng\" for \"settings.language\" must be a 2-letter language code"
+  },
+  "timestamp": "2027-01-01T16:28:54.356609774Z",
+  "request_id": "b8c4e72f-b586-46f4-8044-418fe31559ae"
+}

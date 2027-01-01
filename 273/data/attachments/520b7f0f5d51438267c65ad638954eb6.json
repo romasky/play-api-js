@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "username must be at most 64 characters long"
+  },
+  "timestamp": "2027-01-01T16:31:50.107523839Z",
+  "request_id": "f6437ba4-4a99-46ad-a50a-55dd11507665"
+}

@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": "6b37d3edeb12c1706fda0937",
+      "email": "sandbox-4fc24cccb2486530b2343456e8fc79f9@play-qa.com",
+      "username": "sandbox_4fc24cccb2486530b234",
+      "profile": {
+        "first_name": "Sandbox",
+        "last_name": "User"
+      },
+      "contacts": {
+        "phone_verified": false
+      },
+      "address": {},
+      "employment": {},
+      "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+      },
+      "metadata": {
+        "created_at": "2027-01-01T16:27:25.815Z",
+        "updated_at": "2027-01-01T16:27:25.815Z",
+        "expires_at": "2027-01-02T16:27:25.815Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+      }
+    },
+    {
+      "id": "6b37d3ebeb12c1706fda0934",
+      "email": "wp90s2wz5z@play-qa.com",
+      "username": "user_ycl0f6yk",
+      "profile": {
+        "first_name": "Testreluun",
+        "last_name": "Userpsgylu"
+      },
+      "contacts": {
+        "phone_verified": false
+      },
+      "address": {},
+      "employment": {},
+      "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+      },
+      "metadata": {
+        "created_at": "2027-01-01T16:27:23.82Z",
+        "updated_at": "2027-01-01T16:27:23.82Z",
+        "expires_at": "2027-01-02T16:27:23.82Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+      }
+    }
+  ],
+  "page": 1,
+  "per_page": 2,
+  "total": 186,
+  "total_pages": 93
+}
